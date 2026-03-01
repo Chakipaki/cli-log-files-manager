@@ -2,7 +2,7 @@
 
 A high-performance CLI tool for processing large log files using Node.js streams. Filters, slices, and extracts log entries by level and position without loading the entire file into memory.
 
-Built as part of a Node.js Full Stack learning journey — Week 1 practice project focused on streams, backpressure, and memory efficiency.
+Built as part of a Node.js Full Stack learning journey.
 
 ## How It Works
 
