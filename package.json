@@ -1,0 +1,13 @@
+{
+  "name": "cli-log-files-manager",
+  "version": "1.0.0",
+  "description": "A high-performance CLI tool for processing large log files using Node.js streams. Filters, slices, and extracts log entries by level and position without loading the entire file into memory.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "generate": "node src/generate-logs.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
